@@ -24,6 +24,7 @@ Other user-level attributes
 
 2. support_tickets.csv (Optional Stretch Dataset)
 Used to explore customer onboarding and support issues that may affect retention and user satisfaction.
+
 🧠 Key Skills & Tools
 Category	Skills & Tools
 Data Analysis	Python (Pandas, NumPy), Jupyter Notebook
